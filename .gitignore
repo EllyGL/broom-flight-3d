@@ -1,0 +1,12 @@
+# Godot generated cache and editor state
+.godot/
+*.translation
+
+# Local builds and profiling captures
+dist/
+build/
+*.log
+*.csv
+
+# Downloaded Godot toolchain and incomplete template archive/staging data
+toolchain/
