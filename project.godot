@@ -1,0 +1,38 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+config/name="扫帚突围"
+run/main_scene="res://game/main.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+config/description="Windows 离线第三人称扫帚射击短战役"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.04, 0.07, 0.12, 1)
+
+[physics]
+3d/default_gravity=9.8
+
+[audio]
+default_bus_layout="res://default_bus_layout.tres"
+
+[input]
+flight_forward={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":87)]}
+flight_back={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":83)]}
+flight_left={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":65)]}
+flight_right={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":68)]}
+flight_up={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":32)]}
+flight_down={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":16777238)]}
+flight_boost={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":16777237)]}
+flight_fire={"deadzone":0.2,"events":[Object(InputEventMouseButton,"button_index":1)]}
+flight_shield={"deadzone":0.2,"events":[Object(InputEventMouseButton,"button_index":2)]}
